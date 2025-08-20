@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Menu Cards</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="assets/image/images2/images/favicon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/main2.css">
+</head>
+<body>
+    <section id="main">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent px-4 py-3 ">
+            <a class="navbar-brand text-warning fs-2 fw-bold" href="#">Feane</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item  mx-4"><a class="nav-link text-warning " href="#">Home</a></li>
+                    <li class="nav-item mx-4"><a class="nav-link text-white" href="#">Menu</a></li>
+                    <li class="nav-item mx-4"><a class="nav-link text-white" href="#">About</a></li>
+                    <li class="nav-item mx-4"><a class="nav-link text-white" href="#">Book Table</a></li>
+                </ul>
+                <div class="d-flex gap-4">
+                    <a href="#" class="text-white"><i class="fa fa-user"></i></a>
+                    <a href="#" class="text-white"><i class="fa fa-shopping-cart"></i></a>
+                    <a href="#" class="text-white"><i class="fa fa-search"></i></a>
+                    <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill "
+                        style="transform: translateY(-3px);">Order Online</a>
+                </div>
+            </div>
+        </nav>
+
+        <section id="mainCarousel" class="carousel slide" data-bs-ride="carousel" style="transform: translateY(-50px);">
+            <div class="carousel-inner min-vh-100 d-flex align-items-center">
+                <div class="carousel-item active">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6 text-white">
+                                <h1 class="display-4 fw-bold mb-3 text-warning" style='font-family: "Dancing Script";'>
+                                    Fast Food Restaurant</h1>
+                                <p class="mb-4">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia
+                                    laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat
+                                    dolore, iste magni quos nihil ducimus libero ipsam.
+                                </p>
+                                <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6 text-white">
+                                <h1 class="display-4 fw-bold mb-3 text-warning" style='font-family: "Dancing Script";'>
+                                    Delicious Burgers</h1>
+                                <p class="mb-4">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia
+                                    laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat
+                                    dolore, iste magni quos nihil ducimus libero ipsam.
+                                </p>
+                                <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6 text-white">
+                                <h1 class="display-4 fw-bold mb-3 text-warning" style='font-family: "Dancing Script";'>
+                                    Tasty Pizzas</h1>
+                                <p class="mb-4">
+                                    Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia
+                                    laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat
+                                    dolore, iste magni quos nihil ducimus libero ipsam.
+                                </p>
+                                <a href="#" class="btn btn-warning text-white px-4 py-2 rounded-pill">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-indicators custom-indicators mb-4">
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+        </section>
+
+    </section>
+    <section id="cards">
+        <div class="main d-flex flex-column justify-content-center align-items-center py-4">
+            <div class="main d-flex flex-row justify-content-between align-items-center py-4" style="width:73%;">
+                <div class="card mb-3 bg-dark text-light" style="width: 530px;">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-4 d-flex justify-content-center p-3">
+                            <div class="image-frame">
+                                <div class="image-container">
+                                    <img src="assets/image/images2/images/o1.jpeg" class="pizza-image" alt="Pizza">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8" style='font-family: "Dancing Script";'>
+                            <div class="card-body">
+                                <h5 class="card-title display-6">Pizza Days</h5>
+                                <p class="card-text fs-4">15% Off</p>
+                            </div>
+                            <button type="button" class="btn btn-warning text-light rounded-pill my-4"
+                                style="width: 160px; font-family:'Times New Roman', Times, serif;">
+                                Order Now <i class="fa-solid fa-cart-shopping ms-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card mb-3 bg-dark text-light" style="width: 530px;">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-4 d-flex justify-content-center p-3">
+                            <div class="image-frame">
+                                <div class="image-container">
+                                    <img src="assets/image/images2/images/o2.jpeg" class="pizza-image" alt="Pizza">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8" style='font-family: "Dancing Script";'>
+                            <div class="card-body">
+                                <h5 class="card-title display-6">Tasty Thursdays</h5>
+                                <p class="card-text fs-4">20% Off</p>
+                            </div>
+                            <button type="button" class="btn btn-warning text-light rounded-pill my-4"
+                                style="width: 160px; font-family:'Times New Roman', Times, serif;">
+                                Order Now <i class="fa-solid fa-cart-shopping ms-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-dark" style='font-family: "Dancing Script";'>Our Menu</h1>
+            <ul class="nav nav-pills mb-4 ">
+                <li class="nav-item mx-2">
+                    <a class="nav-link active bg-dark rounded-pill" style="width: 70px; text-align: center;"
+                        aria-current="page" href="#">All</a>
+                </li>
+                <li class="nav-item  mx-2">
+                    <a class="nav-link text-dark" href="#">Burger</a>
+                </li>
+                <li class="nav-item  mx-2">
+                    <a class="nav-link text-dark" href="#">Pizaa</a>
+                </li>
+                <li class="nav-item  mx-2">
+                    <a class="nav-link text-dark" href="#">Patsa</a>
+                </li>
+                <li class="nav-item  mx-2">
+                    <a class="nav-link text-dark" href="#">Fries</a>
+                </li>
+            </ul>
+            <div class="container " style="width: 75%;">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top ">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4 ">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-dark text-white rounded-4">
+                            <div
+                                class="bg-body-secondary d-flex flex-row justify-content-center align-items-center rounded-top">
+                                <img src="assets/image/images2/images/f1.png" class="card-img-top py-4" alt="...">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Card title</h5>
+                                <p class="card-text">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                                    velit, magnam voluptatem repellendus sed eaque</p>
+                                <div class="d-flex flex-row justify-content-between align-items-center">
+                                    <p class="d-inline pt-3">$14</p>
+                                    <a href="#"
+                                        class="btn btn-warning rounded-circle d-flex justify-content-center align-items-center text-light"
+                                        style="width: 40px; height: 40px; border: 0;">
+                                        <i class="fa-solid fa-cart-shopping "></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="btn btn-warning text-light my-5 rounded-pill" style="width: 160px;">View
+                More</button>
+        </div>
+    </section>
+    <section id="burger" class="bg-dark d-flex align-items-center" style="height: 120vh;">
+        <div class="container">
+            <div class="card bg-dark text-light border-0">
+                <div class="row g-0 align-items-center">
+                    <div class="col-lg-5">
+                        <img src="assets/image/images2/images/about-img.png" class="img-fluid rounded-start"
+                            style="height:700px;" alt="About Us">
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="card-body p-5">
+                            <h2 class="card-title mb-4"
+                                style='font-size: 2.5rem; font-weight: bold;font-family: "Dancing Script";'>We Are Feane
+                            </h2>
+                            <p class="card-text mb-5" style="font-size: 1.1rem; line-height: 1.8;">
+                                There are many variations of passages of Lorem Ipsum available, but the majority have
+                                suffered alteration in some form, by injected humour, or randomised words which don't
+                                look even slightly believable. If you are going to use a passage of Lorem Ipsum, you
+                                need to be sure there isn't anything embarrassing hidden in the middle of text. All
+                            </p>
+                            <button type="button" class="btn btn-warning text-light rounded-pill px-4 py-2"
+                                style="font-size: 1.1rem;">
+                                Read More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-6 pe-lg-5">
+                    <h2 class="mb-4 fw-bold" style='font-family: "Dancing Script";'>Book A Table</h2>
+
+                    <form class="row g-3">
+                        <div class="col-12">
+                            <input type="text" class="form-control py-3" placeholder="Your Name">
+                        </div>
+                        <div class="col-12">
+                            <input type="tel" class="form-control py-3" placeholder="Phone Number">
+                        </div>
+                        <div class="col-12">
+                            <input type="email" class="form-control py-3" placeholder="Your Email">
+                        </div>
+                        <div class="col-12">
+                            <select class="form-select py-3">
+                                <option selected>How many persons?</option>
+                                <option>1 Person</option>
+                                <option>2 Persons</option>
+                                <option>3-5 Persons</option>
+                                <option>6+ Persons</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <input type="text" class="form-control py-3" placeholder="mm/dd/yyyy">
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-warning text-white w-50 py-3 fw-bold rounded-pill">BOOK NOW</button>
+                        </div>
+                    </form>
+                </div>
+
+
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="map-container bg-white p-4 shadow-sm" style="height: 100%; min-height: 400px;">
+
+                        <div class="d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215209509326!2d-73.9903086845938!3d40.7127759793276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598c338f691d%3A0x6d5f394e7a1962cc!2sNew%20York%20City%20Hall!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 text-center">
+                    <h2 class="mb-5 fw-bold" style='font-family: "Dancing Script";'>What Says Our Customers</h2>
+                    <div class="d-flex justify-content-center gap-4">
+
+                        <div style="width: 555px;">
+                            <div class="card border-0 bg-dark text-light p-4 shadow-sm w-100 text-start mb-3">
+                                <div class="card-body">
+                                    <p class="card-text mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+                                        minim veniam.</p>
+                                    <h5 class="card-title fw-bold mb-1">Moana Michel!</h5>
+                                    <p class="card-text text-light">magna aliqua</p>
+                                </div>
+                            </div>
+                            <img src="assets/image/images2/images/client1.jpeg"
+                                class="rounded-circle border border-warning d-block"
+                                style="width: 80px; height: 80px; border-width: 3px !important;" alt="Moana Michel">
+                        </div>
+
+
+                        <div style="width: 555px;">
+                            <div class="card border-0 bg-dark text-light p-4 shadow-sm w-100 text-start mb-3">
+                                <div class="card-body">
+                                    <p class="card-text mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+                                        minim veniam.</p>
+                                    <h5 class="card-title fw-bold mb-1">Mike Hamel!</h5>
+                                    <p class="card-text text-light">magna aliqua</p>
+                                </div>
+                            </div>
+                            <img src="assets/image/images2/images/client2.jpeg"
+                                class="rounded-circle border border-warning d-block"
+                                style="width: 80px; height: 80px; border-width: 3px !important;" alt="Mike Hamel">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mt-4">
+                <button class="btn btn-outline-warning mx-2 rounded-circle" style="width: 40px; height: 40px;">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="btn btn-outline-warning mx-2 rounded-circle" style="width: 40px; height: 40px;">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row text-center text-md-start">
+
+                <div class="col-md-4 mb-4 mb-md-0 px-md-4 text-center">
+                    <h2 class="mb-4 fw-bold" style='font-family: "Dancing Script";'>Contact Us</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 hover-orange d-flex justify-content-center">
+                            <i class="fas fa-map-marker-alt me-3"></i>
+                            <span>Location</span>
+                        </li>
+                        <li class="mb-2 hover-orange d-flex justify-content-center">
+                            <i class="fas fa-phone me-3"></i>
+                            <span>Call +01 1234567890</span>
+                        </li>
+                        <li class="hover-orange d-flex justify-content-center">
+                            <i class="fas fa-envelope me-3"></i>
+                            <span>demo@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-4 mb-md-0 px-md-4 text-center">
+                    <h2 class="mb-4 fw-bold" style='font-family: "Dancing Script";'>Feane</h2>
+                    <p class="mx-auto mb-4" style="max-width: 300px;">
+                        Necessary, making this the first true generator on the internet. It uses a dictionary of over
+                        200 Latin words, combined with
+                    </p>
+                    <div class="social-icons d-flex justify-content-center">
+                        <a href="#" class="icon-circle mx-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="icon-circle mx-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="icon-circle mx-2"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="icon-circle mx-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="icon-circle mx-2"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 px-md-4 text-center">
+                    <h3 class="mb-4 fw-bold" style='font-family: "Dancing Script";'>Opening Hours</h3>
+                    <div class="d-flex justify-content-center flex-column">
+                        <p class="mx-auto" style="max-width: 300px;">Everyday</p>
+                        <p class="mx-auto" style="max-width: 300px;">10:00 Am -10:00 Pm</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-5 bg-secondary mx-auto" style="max-width: 90%;">
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-2">© 2025 All Rights Reserved By Free Html Templates</p>
+                    <p>© Distributed By ThemeWagon</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
